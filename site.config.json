@@ -1,4 +1,5 @@
 {
+  "credit": { "show": true, "name": "Ilyass Badreddine", "whatsapp": "+212701146769" },
   "name": "Nassim Barber",
   "tagline": { "fr": "Barbier sur rendez-vous", "en": "Barbershop bookings", "ar": "حلاق بالموعد" },
   "whatsappNumber": "+212701146769",

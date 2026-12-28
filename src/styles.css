@@ -132,3 +132,5 @@ fieldset { margin-block-start: .875rem; }
 .days .choice { padding-block: .35rem; min-width: 4rem; }
 .days b { font-size: 1.4rem; }
 .barbers { margin-block-start: .875rem; }
+
+.button bdi { white-space: nowrap; }

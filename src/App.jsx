@@ -4,6 +4,7 @@ import { freeTimes, openDays, shopNow, toTime, whatsappUrl } from '../shared/rul
 import { longDate, money, strings, weekday } from './i18n.js'
 import Request from './Request.jsx'
 import Owner from './Owner.jsx'
+import MadeBy from './MadeBy.jsx'
 
 const languages = { fr: ['FR', 'Français'], en: ['EN', 'English'], ar: ['ع', 'العربية'] }
 const read = (key) => { try { return localStorage.getItem(key) } catch { return null } }
@@ -154,7 +155,7 @@ export default function App() {
           </div>
         </section>
       </main>
-      <footer className="wrap"><p>{t.sample}</p><a href="#/owner">{t.owner}</a></footer>
+      <footer className="wrap"><p>{t.sample}</p><a href="#/owner">{t.owner}</a><MadeBy lang={lang} /></footer>
     </>
   )
 }
