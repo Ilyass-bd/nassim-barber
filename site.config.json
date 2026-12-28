@@ -1,0 +1,25 @@
+{
+  "name": "Nassim Barber",
+  "tagline": { "fr": "Barbier sur rendez-vous", "en": "Barbershop bookings", "ar": "حلاق بالموعد" },
+  "whatsappNumber": "+212701146769",
+  "phone": "+212 701 146 769",
+  "address": {
+    "fr": "8 rue des Jasmins, quartier Nassim (adresse fictive)",
+    "en": "8 rue des Jasmins, Nassim district (sample address)",
+    "ar": "8 زنقة الياسمين، حي النسيم (عنوان وهمي)"
+  },
+  "timeZone": "Africa/Casablanca",
+  "hours": { "open": "10:00", "close": "20:00", "closedDays": [1] },
+  "daysAhead": 14,
+  "barbers": [
+    { "id": "karim", "name": { "fr": "Karim", "en": "Karim", "ar": "كريم" }, "about": { "fr": "Dégradés et barbe", "en": "Fades and beards", "ar": "التدريج واللحية" }, "color": "#1f3fd6" },
+    { "id": "yassine", "name": { "fr": "Yassine", "en": "Yassine", "ar": "ياسين" }, "about": { "fr": "Coupe classique", "en": "Classic cuts", "ar": "القصات الكلاسيكية" }, "color": "#c9302c" },
+    { "id": "hamza", "name": { "fr": "Hamza", "en": "Hamza", "ar": "حمزة" }, "about": { "fr": "Enfants et ados", "en": "Kids and teens", "ar": "الأطفال واليافعون" }, "color": "#131a3a" }
+  ],
+  "services": [
+    { "id": "cut", "name": { "fr": "Coupe", "en": "Haircut", "ar": "حلاقة الشعر" }, "minutes": 30, "price": 50 },
+    { "id": "beard", "name": { "fr": "Barbe", "en": "Beard", "ar": "اللحية" }, "minutes": 30, "price": 30 },
+    { "id": "both", "name": { "fr": "Coupe et barbe", "en": "Haircut and beard", "ar": "الشعر واللحية" }, "minutes": 60, "price": 70 },
+    { "id": "kid", "name": { "fr": "Coupe enfant", "en": "Child’s cut", "ar": "حلاقة طفل" }, "minutes": 30, "price": 35 }
+  ]
+}
